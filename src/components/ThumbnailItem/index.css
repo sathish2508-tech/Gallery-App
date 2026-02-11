@@ -1,0 +1,19 @@
+/* Write your code here. */
+.tumbnail-item {
+  margin-right: 8px;
+}
+.tumbnail-button {
+  background-color: transparent;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+.tumbnail-Image.active {
+  opacity: 1;
+  height: 60px;
+  width: 60px;
+  border-radius: 8px;
+}
+.tumbnail-Image {
+  opacity: 0.5;
+}
